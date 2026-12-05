@@ -1206,7 +1206,7 @@
       },
       "name": "Function",
       "onePagerSchema": {
-        "description": "Turns the company's initiatives into its pillars — a function such as finance, HR or IT",
+        "description": "Turns the company's initiatives and enablers into its pillars — a function such as finance, HR or IT",
         "properties": {
           "companyAmbition": {
             "properties": {

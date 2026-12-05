@@ -7,6 +7,14 @@ The GitHub Release for each tag carries the same three lines.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions follow
 the `version` in `skills/strategy-one-pager/SKILL.md`; the tag is `v<version>`.
 
+## [0.20.0] - 2026-11-26
+
+- Changed: the methodology's Function template now describes itself by both things that cascade
+  into it — the company's initiatives and its enablers become the function's pillars. The
+  skill's output is unchanged: it still writes the company page and its function pages.
+- Methodology: `sha256:6fb055dd`
+- Tested on: the skill's own validator against the golden bundles (no model run)
+
 ## [0.19.0] - 2026-11-17
 
 - Changed: every template of the methodology now carries a name — Company, Function, Department
