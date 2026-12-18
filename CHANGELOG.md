@@ -7,6 +7,13 @@ The GitHub Release for each tag carries the same three lines.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions follow
 the `version` in `skills/strategy-one-pager/SKILL.md`; the tag is `v<version>`.
 
+## [0.20.1] - 2026-12-16
+
+- Changed: the bundled methodology schema is written without indentation, which makes the plugin
+  about a fifth smaller. The schema and the skill's output are unchanged.
+- Methodology: `sha256:6fb055dd`
+- Tested on: the skill's own validator against the golden bundles (no model run)
+
 ## [0.20.0] - 2026-11-26
 
 - Changed: the methodology's Function template now describes itself by both things that cascade
